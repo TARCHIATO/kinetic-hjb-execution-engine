@@ -1,0 +1,57 @@
+{
+  "name": "hjb-native-codegen",
+  "repo": "kinetic-hjb-execution-engine",
+  "flags": [
+    "-DKINETIC_HJB_ENABLE_NATIVE_ARCH=ON",
+    "-DKINETIC_HJB_ENABLE_CODEGEN_AUDIT=ON",
+    "-DKINETIC_HJB_BUILD_BENCHMARKS=ON"
+  ],
+  "targets": null,
+  "regex": null,
+  "repeat": null,
+  "post": null,
+  "build_type": "Release",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/kinetic-hjb-execution-engine",
+        "-B",
+        "/local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-native-codegen",
+        "-DCMAKE_BUILD_TYPE=Release",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKINETIC_HJB_ENABLE_NATIVE_ARCH=ON",
+        "-DKINETIC_HJB_ENABLE_CODEGEN_AUDIT=ON",
+        "-DKINETIC_HJB_BUILD_BENCHMARKS=ON"
+      ],
+      "exit_code": 0,
+      "seconds": 0.9835876670000019
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-native-codegen",
+        "--parallel",
+        "2"
+      ],
+      "exit_code": 0,
+      "seconds": 4.660102084000002
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-native-codegen --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/hjb-native-codegen.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 6.046382999999999
+    }
+  ],
+  "status": "passed"
+}

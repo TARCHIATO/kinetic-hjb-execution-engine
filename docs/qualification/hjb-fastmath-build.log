@@ -1,0 +1,39 @@
+[  7%] Building CXX object tests/CMakeFiles/kinetic_hjb_tests.dir/test_types.cpp.o
+[  7%] Building CXX object tests/CMakeFiles/kinetic_hjb_numerics_tests.dir/test_numerics.cpp.o
+[ 11%] Linking CXX executable kinetic_hjb_tests
+[ 15%] Linking CXX executable kinetic_hjb_numerics_tests
+[ 15%] Built target kinetic_hjb_tests
+[ 19%] Building CXX object tests/CMakeFiles/kinetic_hjb_engine_tests.dir/test_engine.cpp.o
+[ 19%] Built target kinetic_hjb_numerics_tests
+[ 23%] Building CXX object tests/CMakeFiles/kinetic_hjb_concurrency_tests.dir/test_concurrency.cpp.o
+[ 26%] Linking CXX executable kinetic_hjb_engine_tests
+[ 26%] Built target kinetic_hjb_engine_tests
+[ 30%] Building CXX object tests/CMakeFiles/kinetic_hjb_allocation_tests.dir/test_allocation.cpp.o
+[ 34%] Linking CXX executable kinetic_hjb_concurrency_tests
+[ 34%] Built target kinetic_hjb_concurrency_tests
+[ 38%] Building CXX object tests/CMakeFiles/kinetic_hjb_reference_tests.dir/test_reference.cpp.o
+[ 42%] Linking CXX executable kinetic_hjb_allocation_tests
+[ 42%] Built target kinetic_hjb_allocation_tests
+[ 46%] Building CXX object tests/CMakeFiles/kinetic_hjb_temporal_tests.dir/test_temporal.cpp.o
+[ 50%] Linking CXX executable kinetic_hjb_reference_tests
+[ 50%] Built target kinetic_hjb_reference_tests
+[ 53%] Building CXX object tests/CMakeFiles/kinetic_hjb_grid_size_tests.dir/test_grid_sizes.cpp.o
+[ 57%] Linking CXX executable kinetic_hjb_temporal_tests
+[ 57%] Built target kinetic_hjb_temporal_tests
+[ 61%] Building CXX object tests/CMakeFiles/kinetic_hjb_evaluation_tests.dir/test_evaluation.cpp.o
+[ 65%] Linking CXX executable kinetic_hjb_grid_size_tests
+[ 65%] Built target kinetic_hjb_grid_size_tests
+[ 69%] Building CXX object tests/CMakeFiles/kinetic_hjb_replay_tests.dir/test_replay.cpp.o
+[ 73%] Linking CXX executable kinetic_hjb_evaluation_tests
+[ 73%] Built target kinetic_hjb_evaluation_tests
+[ 76%] Building CXX object tests/CMakeFiles/kinetic_hjb_diagnostics_tests.dir/test_diagnostics.cpp.o
+[ 80%] Linking CXX executable kinetic_hjb_replay_tests
+[ 80%] Built target kinetic_hjb_replay_tests
+[ 84%] Building CXX object examples/CMakeFiles/kinetic_hjb_example.dir/basic.cpp.o
+[ 88%] Linking CXX executable kinetic_hjb_diagnostics_tests
+[ 88%] Built target kinetic_hjb_diagnostics_tests
+[ 92%] Building CXX object examples/CMakeFiles/kinetic_hjb_liquidation_example.dir/liquidation.cpp.o
+[ 96%] Linking CXX executable kinetic_hjb_example
+[ 96%] Built target kinetic_hjb_example
+[100%] Linking CXX executable kinetic_hjb_liquidation_example
+[100%] Built target kinetic_hjb_liquidation_example

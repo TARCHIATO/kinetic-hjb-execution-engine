@@ -1,0 +1,55 @@
+{
+  "name": "hjb-san",
+  "repo": "kinetic-hjb-execution-engine",
+  "flags": [
+    "-DKINETIC_HJB_ENABLE_SANITIZERS=ON",
+    "-DKINETIC_HJB_ENABLE_CODEGEN_AUDIT=OFF"
+  ],
+  "targets": null,
+  "regex": null,
+  "repeat": null,
+  "post": null,
+  "build_type": "Debug",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/kinetic-hjb-execution-engine",
+        "-B",
+        "/local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-san",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKINETIC_HJB_ENABLE_SANITIZERS=ON",
+        "-DKINETIC_HJB_ENABLE_CODEGEN_AUDIT=OFF"
+      ],
+      "exit_code": 0,
+      "seconds": 0.5098246660000001
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-san",
+        "--parallel",
+        "2"
+      ],
+      "exit_code": 0,
+      "seconds": 4.2747037500000005
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-san --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/hjb-san.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 4.413707416000001
+    }
+  ],
+  "status": "passed"
+}

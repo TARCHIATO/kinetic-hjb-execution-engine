@@ -1,0 +1,3 @@
+[ 50%] Building CXX object tests/CMakeFiles/kinetic_hjb_concurrency_tests.dir/test_concurrency.cpp.o
+[100%] Linking CXX executable kinetic_hjb_concurrency_tests
+[100%] Built target kinetic_hjb_concurrency_tests

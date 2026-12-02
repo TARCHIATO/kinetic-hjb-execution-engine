@@ -1,0 +1,27 @@
+Test project /local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-fastmath
+      Start  1: kinetic_hjb_tests
+ 1/11 Test  #1: kinetic_hjb_tests ................   Passed    0.17 sec
+      Start  2: kinetic_hjb_numerics_tests
+ 2/11 Test  #2: kinetic_hjb_numerics_tests .......   Passed    0.41 sec
+      Start  3: kinetic_hjb_engine_tests
+ 3/11 Test  #3: kinetic_hjb_engine_tests .........   Passed    0.33 sec
+      Start  4: kinetic_hjb_concurrency_tests
+ 4/11 Test  #4: kinetic_hjb_concurrency_tests ....   Passed    0.60 sec
+      Start  5: kinetic_hjb_allocation_tests
+ 5/11 Test  #5: kinetic_hjb_allocation_tests .....   Passed    0.29 sec
+      Start  6: kinetic_hjb_reference_tests
+ 6/11 Test  #6: kinetic_hjb_reference_tests ......   Passed    0.35 sec
+      Start  7: kinetic_hjb_temporal_tests
+ 7/11 Test  #7: kinetic_hjb_temporal_tests .......   Passed    0.23 sec
+      Start  8: kinetic_hjb_grid_size_tests
+ 8/11 Test  #8: kinetic_hjb_grid_size_tests ......   Passed    0.29 sec
+      Start  9: kinetic_hjb_evaluation_tests
+ 9/11 Test  #9: kinetic_hjb_evaluation_tests .....   Passed    0.24 sec
+      Start 10: kinetic_hjb_replay_tests
+10/11 Test #10: kinetic_hjb_replay_tests .........   Passed    0.49 sec
+      Start 11: kinetic_hjb_diagnostics_tests
+11/11 Test #11: kinetic_hjb_diagnostics_tests ....   Passed    0.57 sec
+
+100% tests passed out of 11
+
+Total Test time (real) =   3.98 sec

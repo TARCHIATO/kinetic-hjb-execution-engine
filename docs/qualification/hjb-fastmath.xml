@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="11"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="3"
+	timestamp="2026-12-01T10:07:43"
+	>
+	<testcase name="kinetic_hjb_tests" classname="kinetic_hjb_tests" time="0.167751" status="run">
+		<properties/>
+		<system-out>all tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_numerics_tests" classname="kinetic_hjb_numerics_tests" time="0.414656" status="run">
+		<properties/>
+		<system-out>all numerical tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_engine_tests" classname="kinetic_hjb_engine_tests" time="0.325994" status="run">
+		<properties/>
+		<system-out>all engine tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_concurrency_tests" classname="kinetic_hjb_concurrency_tests" time="0.595445" status="run">
+		<properties/>
+		<system-out>SPSC contention tests passed for both solver policies
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_allocation_tests" classname="kinetic_hjb_allocation_tests" time="0.2942" status="run">
+		<properties/>
+		<system-out>hot-path allocation tests passed for both solver policies
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_reference_tests" classname="kinetic_hjb_reference_tests" time="0.347232" status="run">
+		<properties/>
+		<system-out>all analytical reference tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_temporal_tests" classname="kinetic_hjb_temporal_tests" time="0.230052" status="run">
+		<properties/>
+		<system-out>all temporal contract tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_grid_size_tests" classname="kinetic_hjb_grid_size_tests" time="0.293446" status="run">
+		<properties/>
+		<system-out>all grid-size tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_evaluation_tests" classname="kinetic_hjb_evaluation_tests" time="0.240898" status="run">
+		<properties/>
+		<system-out>all coherent evaluation tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_replay_tests" classname="kinetic_hjb_replay_tests" time="0.493535" status="run">
+		<properties/>
+		<system-out>all deterministic replay tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_diagnostics_tests" classname="kinetic_hjb_diagnostics_tests" time="0.572683" status="run">
+		<properties/>
+		<system-out>all diagnostics tests passed
+</system-out>
+	</testcase>
+</testsuite>

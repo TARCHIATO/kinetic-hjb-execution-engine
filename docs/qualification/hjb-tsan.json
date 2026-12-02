@@ -1,0 +1,59 @@
+{
+  "name": "hjb-tsan",
+  "repo": "kinetic-hjb-execution-engine",
+  "flags": [
+    "-DKINETIC_HJB_ENABLE_THREAD_SANITIZER=ON",
+    "-DKINETIC_HJB_ENABLE_CODEGEN_AUDIT=OFF"
+  ],
+  "targets": [
+    "kinetic_hjb_concurrency_tests"
+  ],
+  "regex": "^kinetic_hjb_concurrency_tests$",
+  "repeat": 20,
+  "post": null,
+  "build_type": "Debug",
+  "expected_config_failure": false,
+  "steps": [
+    {
+      "step": "configure",
+      "command": [
+        "cmake",
+        "-S",
+        "/local/local_host/admission/kinetic-hjb-execution-engine",
+        "-B",
+        "/local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-tsan",
+        "-DCMAKE_BUILD_TYPE=Debug",
+        "-DCMAKE_CXX_COMPILER=/usr/bin/clang++",
+        "-DKINETIC_HJB_ENABLE_THREAD_SANITIZER=ON",
+        "-DKINETIC_HJB_ENABLE_CODEGEN_AUDIT=OFF"
+      ],
+      "exit_code": 0,
+      "seconds": 0.5590331670000026
+    },
+    {
+      "step": "build",
+      "command": [
+        "cmake",
+        "--build",
+        "/local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-tsan",
+        "--parallel",
+        "2",
+        "--target",
+        "kinetic_hjb_concurrency_tests"
+      ],
+      "exit_code": 0,
+      "seconds": 0.6641240419999974
+    },
+    {
+      "step": "tests",
+      "command": [
+        "/bin/sh",
+        "-c",
+        "ulimit -s 32768; exec ctest --test-dir /local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-tsan --output-on-failure --timeout 120 -j 1 --output-junit /local/local_host/admission/.validation/final-review/hjb-tsan.xml -R '^kinetic_hjb_concurrency_tests$' --repeat until-fail:20"
+      ],
+      "exit_code": 0,
+      "seconds": 95.39354383300001
+    }
+  ],
+  "status": "passed"
+}

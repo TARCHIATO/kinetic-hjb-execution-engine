@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="12"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="6"
+	timestamp="2026-12-01T10:07:32"
+	>
+	<testcase name="kinetic_hjb_tests" classname="kinetic_hjb_tests" time="0.191845" status="run">
+		<properties/>
+		<system-out>all tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_numerics_tests" classname="kinetic_hjb_numerics_tests" time="0.401969" status="run">
+		<properties/>
+		<system-out>all numerical tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_engine_tests" classname="kinetic_hjb_engine_tests" time="0.236772" status="run">
+		<properties/>
+		<system-out>all engine tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_concurrency_tests" classname="kinetic_hjb_concurrency_tests" time="0.694741" status="run">
+		<properties/>
+		<system-out>SPSC contention tests passed for both solver policies
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_allocation_tests" classname="kinetic_hjb_allocation_tests" time="0.291677" status="run">
+		<properties/>
+		<system-out>hot-path allocation tests passed for both solver policies
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_reference_tests" classname="kinetic_hjb_reference_tests" time="0.362983" status="run">
+		<properties/>
+		<system-out>all analytical reference tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_temporal_tests" classname="kinetic_hjb_temporal_tests" time="0.32945" status="run">
+		<properties/>
+		<system-out>all temporal contract tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_grid_size_tests" classname="kinetic_hjb_grid_size_tests" time="0.320473" status="run">
+		<properties/>
+		<system-out>all grid-size tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_evaluation_tests" classname="kinetic_hjb_evaluation_tests" time="0.381756" status="run">
+		<properties/>
+		<system-out>all coherent evaluation tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_replay_tests" classname="kinetic_hjb_replay_tests" time="0.349394" status="run">
+		<properties/>
+		<system-out>all deterministic replay tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_diagnostics_tests" classname="kinetic_hjb_diagnostics_tests" time="0.378465" status="run">
+		<properties/>
+		<system-out>all diagnostics tests passed
+</system-out>
+	</testcase>
+	<testcase name="kinetic_hjb_codegen_audit" classname="kinetic_hjb_codegen_audit" time="2.07779" status="run">
+		<properties/>
+		<system-out>hot-path code-generation audit passed
+compiler: Apple clang version 17.0.0 (clang-1700.0.13.5)
+object bytes: 14640
+assembly lines: 4065
+undefined symbols: 1
+report directory: /local/local_host/admission/kinetic-hjb-execution-engine/build-hjb-native-codegen/tests/codegen-audit
+</system-out>
+	</testcase>
+</testsuite>

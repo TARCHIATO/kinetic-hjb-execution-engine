@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="(empty)"
+	tests="1"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname=""
+	time="95"
+	timestamp="2026-12-01T10:07:50"
+	>
+	<testcase name="kinetic_hjb_concurrency_tests" classname="kinetic_hjb_concurrency_tests" time="4.60015" status="run">
+		<properties/>
+		<system-out>SPSC contention tests passed for both solver policies
+</system-out>
+	</testcase>
+</testsuite>
